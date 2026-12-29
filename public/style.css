@@ -1563,5 +1563,145 @@ html body #screen #scores85 header button:nth-child(3){background:linear-gradien
 @media(min-aspect-ratio:21/9){html body #screen.home #lobby37{inset-inline:max(2vw,calc(50% - 115 * var(--vh97)))!important}}
 @media(max-height:420px){#screen.prefs34 #about92{padding-bottom:4em}#friends101>section{padding:.8em}}
 
+/* Full-screen responsive fit across Crate, Settings, Market, Leaderboard, Skills & Shell screens */
+html body #screen.loot75{
+ display:flex!important;align-items:safe center!important;justify-content:safe center!important;
+ overflow:auto!important;padding:clamp(8px,calc(2.2 * var(--vh97)),24px) clamp(10px,calc(2.5 * var(--vw97)),32px)!important;
+ box-sizing:border-box!important;
+}
+html body #screen.loot75 .treasure75{
+ width:100%!important;max-width:1180px!important;min-width:0!important;max-height:100%!important;
+ grid-template-columns:minmax(0,35fr) minmax(0,65fr)!important;gap:clamp(10px,calc(2 * var(--vw97)),28px)!important;
+ box-sizing:border-box!important;
+}
+html body #screen.loot75 .single75{
+ max-width:520px!important;margin:auto!important;gap:clamp(10px,calc(2.5 * var(--vh97)),24px)!important;
+}
+html body #screen.loot75 .relic75{min-width:0!important}
+html body #screen.loot75 .art75{height:clamp(120px,calc(38 * var(--vh97)),280px)!important}
+html body #screen.loot75 .vault27,html body #screen.loot75 .chest32{
+ width:clamp(92px,calc(26 * var(--vh97)),200px)!important;height:clamp(92px,calc(26 * var(--vh97)),200px)!important;
+}
+html body #screen.loot75 .reward75>*{
+ width:clamp(68px,calc(19 * var(--vh97)),148px)!important;height:clamp(68px,calc(19 * var(--vh97)),148px)!important;
+}
+html body #screen.loot75 label{font-size:clamp(10px,calc(2.2 * var(--vh97)),14px)!important;padding:clamp(4px,calc(.9 * var(--vh97)),8px) clamp(10px,calc(2 * var(--vh97)),18px)!important}
+html body #screen.loot75 .relic75 strong{font-size:clamp(18px,calc(4.6 * var(--vh97)),38px)!important;display:block;line-height:1.1}
+html body #screen.loot75 .relic75 p{font-size:clamp(11px,calc(2.6 * var(--vh97)),17px)!important;max-width:34ch}
+html body #screen.loot75 #swap29{
+ min-width:0!important;max-height:calc(94 * var(--vh97))!important;overflow-y:auto!important;
+ padding:clamp(10px,calc(2.8 * var(--vh97)),24px)!important;gap:clamp(8px,calc(2 * var(--vh97)),18px)!important;
+ border-radius:clamp(14px,calc(3 * var(--vh97)),24px)!important;box-sizing:border-box!important;
+}
+html body #screen.loot75 #swap29 header{font-size:clamp(15px,calc(3.6 * var(--vh97)),24px)!important;gap:8px;flex-wrap:wrap}
+html body #screen.loot75 #swap29 header small{font-size:clamp(10px,calc(2.2 * var(--vh97)),13px)!important}
+html body #screen.loot75 #swap29 section{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:clamp(6px,calc(1.4 * var(--vh97)),14px)!important}
+html body #screen.loot75 #swap29 footer{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:clamp(6px,calc(1.4 * var(--vh97)),14px)!important}
+html body #screen.loot75 .treasure75 button{
+ padding:clamp(7px,calc(1.7 * var(--vh97)),14px) clamp(6px,calc(1.2 * var(--vw97)),14px)!important;
+ font-size:clamp(11px,calc(2.6 * var(--vh97)),17px)!important;
+}
+html body #screen.loot75 button small{font-size:clamp(9px,calc(2.1 * var(--vh97)),13px)!important}
+html body #screen.loot75 .slot44>:first-child{
+ width:clamp(34px,calc(10.5 * var(--vh97)),68px)!important;height:clamp(34px,calc(10.5 * var(--vh97)),68px)!important;
+}
+html body #screen.loot75 .treasure75 .take44{padding:clamp(8px,calc(2 * var(--vh97)),15px) clamp(14px,calc(3 * var(--vh97)),28px)!important}
+@media(max-width:720px) and (max-height:430px){
+ html body #screen.loot75 .treasure75{grid-template-columns:minmax(0,30fr) minmax(0,70fr)!important}
+ html body #screen.loot75 .art75{height:110px!important}
+ html body #screen.loot75 .vault27,html body #screen.loot75 .chest32{width:88px!important;height:88px!important}
+ html body #screen.loot75 .reward75>*{width:64px!important;height:64px!important}
+}
+
+/* Settings & all .pro20 panels: true full-screen fit with inner scrolling */
+html body #screen.prefs34{padding:0!important;overflow:hidden!important}
+html body #screen.prefs34 .panel.pro20{
+ width:100%!important;max-width:100%!important;height:100%!important;max-height:100%!important;
+ border:none!important;border-radius:0!important;box-shadow:none!important;margin:0!important;
+ display:flex!important;flex-direction:column!important;overflow:hidden!important;
+ padding:0 clamp(10px,calc(2.6 * var(--vw97)),32px) clamp(8px,calc(1.8 * var(--vh97)),20px)!important;
+ box-sizing:border-box!important;
+}
+html body #screen.prefs34 .bar20{
+ flex:0 0 auto!important;height:clamp(48px,calc(13 * var(--vh97)),76px)!important;
+ margin:0 0 clamp(8px,calc(1.8 * var(--vh97)),18px)!important;padding:0!important;
+ border-radius:0!important;position:static!important;
+}
+html body #screen.prefs34 .bar20 h2{font-size:clamp(20px,calc(5.6 * var(--vh97)),38px)!important}
+html body #screen.prefs34 .options20{
+ flex:1 1 auto!important;min-height:0!important;height:auto!important;
+ grid-template-columns:clamp(120px,22%,240px) minmax(0,1fr)!important;
+ gap:clamp(10px,calc(2 * var(--vw97)),24px)!important;align-items:stretch!important;
+}
+html body #screen.prefs34 .options20 nav{
+ height:100%!important;min-height:0!important;overflow-y:auto!important;align-content:start!important;
+ padding-right:2px!important;
+}
+html body #screen.prefs34 .options20 nav button{
+ height:clamp(38px,calc(9.5 * var(--vh97)),58px)!important;min-height:38px!important;
+ font-size:clamp(12px,min(calc(3.2 * var(--vh97)),calc(1.9 * var(--vw97))),19px)!important;
+}
+html body #screen.prefs34 .options20 .right20{
+ height:100%!important;max-height:100%!important;min-height:0!important;overflow-y:auto!important;
+ padding:clamp(10px,calc(2 * var(--vh97)),20px) clamp(12px,calc(2.2 * var(--vw97)),24px)!important;
+}
+html body #screen.prefs34 .right20 h3{font-size:clamp(16px,calc(4.2 * var(--vh97)),26px)!important;margin-bottom:6px!important}
+html body #screen.prefs34 .control20{
+ min-height:clamp(42px,calc(9 * var(--vh97)),58px)!important;gap:10px!important;flex-wrap:wrap!important;
+ font-size:clamp(12px,calc(2.6 * var(--vh97)),17px)!important;padding:4px 0!important;
+}
+html body #screen.prefs34 .options20 button{font-size:clamp(11px,calc(2.5 * var(--vh97)),15px)!important;padding:clamp(6px,calc(1.1 * var(--vh97)),10px) clamp(9px,calc(1.4 * var(--vw97)),16px)!important}
+html body #screen.prefs34 .control20 input{width:clamp(90px,calc(22 * var(--vw97)),240px)!important}
+html body #screen.prefs34 .right20 small{font-size:clamp(11px,calc(2.1 * var(--vh97)),14px)!important}
+
+/* Generic .panel.pro20 & .board31 full-screen safety */
+html body #screen:not(.home)>.panel.pro20{
+ max-width:100%!important;max-height:100%!important;box-sizing:border-box!important;
+ overflow-y:auto!important;
+}
+html body #screen.ui31{padding:0!important;overflow:hidden!important}
+html body #screen.ui31>.board31{
+ width:100%!important;max-width:100%!important;height:100%!important;max-height:100%!important;
+ overflow-y:auto!important;box-sizing:border-box!important;
+ padding:clamp(8px,calc(2 * var(--vh97)),20px) clamp(10px,calc(2.5 * var(--vw97)),28px)!important;
+}
+
+/* Rift Market full-screen fit */
+html body #screen.havoc95{padding:0!important;overflow:hidden!important}
+html body #screen.havoc95 .store95{
+ width:100%!important;max-width:100%!important;height:100%!important;max-height:100%!important;
+ border:none!important;border-radius:0!important;box-shadow:none!important;box-sizing:border-box!important;
+ padding:clamp(8px,calc(2.2 * var(--vh97)),24px) clamp(10px,calc(2.5 * var(--vw97)),32px)!important;
+}
+html body #screen.havoc95 .store95 article{flex:1 1 auto!important;min-height:0!important;overflow-y:auto!important}
+
+/* Leaderboard & Friends full-screen fit */
+html body #screen.hall85{padding:0!important;overflow:hidden!important}
+html body #screen.hall85 #scores85{
+ width:100%!important;max-width:100%!important;height:100%!important;max-height:100%!important;
+ border:none!important;border-radius:0!important;box-sizing:border-box!important;
+ display:flex!important;flex-direction:column!important;overflow:hidden!important;
+}
+html body #screen.hall85 #scores85 .grid85,
+html body #screen.hall85 #friends101{
+ flex:1 1 auto!important;min-height:0!important;height:auto!important;overflow:hidden!important;
+}
+html body #screen.hall85 #friends101>section{min-height:0!important;height:100%!important;overflow-y:auto!important}
+
+/* Skills (#kit86) full-screen fit */
+html body #screen.studio86{padding:0!important;overflow:hidden!important}
+html body #screen.studio86 #kit86{
+ width:100%!important;max-width:100%!important;height:100%!important;max-height:100%!important;
+ box-sizing:border-box!important;overflow:hidden!important;
+}
+html body #screen.studio86 #kit86 .layout86{min-height:0!important;overflow:hidden!important}
+html body #screen.studio86 #kit86 :is(.cards86,.deck86){min-height:0!important;overflow-y:auto!important}
+
+/* Profile dialog short-screen safety */
+dialog.gate95{box-sizing:border-box!important;overflow-y:auto!important}
+dialog.gate95 .art95{min-width:0!important}
+dialog.gate95 section{min-width:0!important}
+
+
 dialog.gate95 .leave101{display:block;background:transparent;border:none;color:#d5faff;text-decoration:underline;font:600 13px system-ui;padding:.45em;margin:auto;cursor:pointer}
 dialog.gate95 section:has(.leave101){overflow-y:auto;touch-action:pan-y;max-height:90dvh}
