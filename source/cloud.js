@@ -235,6 +235,29 @@ window.arena99=(()=>{
   }catch{say('Online play unavailable. Play as guest or refresh to retry.')}
  }
  window.addEventListener?.('beforeunload',()=>{if(pending&&connected)flush()})
+ const earlyTurn=el('turn36')
+ if(earlyTurn&&typeof matchMedia==='function'){
+  const pm=matchMedia('(orientation:portrait)'),cm=matchMedia('(pointer:coarse)')
+  const isFs=()=>document.fullscreenElement||document.webkitFullscreenElement
+  const canFs=()=>{const r=document.documentElement;return !!(r?.requestFullscreen&&document.fullscreenEnabled!==false||r?.webkitRequestFullscreen&&document.webkitFullscreenEnabled!==false)}
+  const syncTurn=()=>{
+   const on=pm.matches&&(cm.matches||navigator?.maxTouchPoints>0||innerWidth<=900)
+   earlyTurn.classList.toggle('on',on)
+   const fb=el('full36');if(fb){fb.textContent=isFs()?'⛶　Windowed':'⛶　Fullscreen';fb.hidden=!isFs()&&!canFs()}
+  }
+  const fb=el('full36'),eb=el('exit36')
+  if(fb)fb.onclick=async()=>{
+   try{
+    if(isFs())await (document.exitFullscreen||document.webkitExitFullscreen).call(document)
+    else await (document.documentElement.requestFullscreen||document.documentElement.webkitRequestFullscreen).call(document.documentElement)
+   }catch{const h=el('hint36');if(h)h.textContent='Fullscreen unavailable here'}
+   syncTurn()
+  }
+  if(eb)eb.onclick=()=>{const h=el('hint36');if(h)h.textContent='Rotate your phone to continue'}
+  window.addEventListener?.('resize',syncTurn)
+  pm.addEventListener?.('change',syncTurn)
+  syncTurn()
+ }
  connect()
  return state
 })()

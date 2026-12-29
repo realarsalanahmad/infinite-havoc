@@ -44,3 +44,13 @@
 @keyframes stripe99{from{background-position:0 0}to{background-position:28px 0}}
 @keyframes rise99{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){#loading99 .orb99:before,#loading99 .orb99 span,#loading99 .orb99 b,#loading99 .fill99{animation:none}}
+#turn36{display:none;background:#000;position:fixed;inset:0;z-index:2147483647;color:#fff;align-items:center;justify-content:center;text-align:center;font:600 16px system-ui;touch-action:manipulation}
+#turn36.on{display:flex}
+#turn36 nav{position:absolute;top:max(18px,env(safe-area-inset-top));left:5%;right:5%;display:flex;justify-content:space-between}
+#turn36 button{min-height:44px;border:1px solid #567455;border-radius:13px;background:#151f18;color:#fff;font:700 15px system-ui;padding:0 16px;cursor:pointer}
+#turn36 button[hidden]{display:none!important}
+#turn36 h2{font:700 clamp(24px,7vw,36px) Crest,serif;margin:24px 0 8px}
+#turn36 p{font-size:14px;color:#b6c2ad;font-weight:500;max-width:80vw;margin:auto}
+#turn36 svg{animation:tilt36 2.6s ease-in-out infinite}
+@keyframes tilt36{0%,18%{transform:rotate(0)}55%,86%{transform:rotate(-90deg)}}
+@media(prefers-reduced-motion:reduce){#turn36 svg{animation:none}}

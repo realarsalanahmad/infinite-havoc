@@ -7403,17 +7403,9 @@ $('hud').insertAdjacentHTML('beforeend','<button id=use13 hidden onclick="intera
 $('hud').insertAdjacentHTML('beforeend','<div id=cash15></div><div id=task15></div><div id=score15></div>');$('hud').insertAdjacentHTML('afterbegin','<div id=bars15></div>');document.body.insertAdjacentHTML('beforeend','<div id=out15></div>');map();selectHero(party6.includes(account.hero)?account.hero:19)
 const portrait36=matchMedia('(orientation:portrait)'),phone36=matchMedia('(pointer:coarse)')
 document.body.insertAdjacentHTML('beforeend',`<style>
-#turn36{display:none;background:black;position:fixed;inset:0;z-index:2147483647;color:#fff;align-items:center;justify-content:center;text-align:center;font:600 16px system-ui;touch-action:manipulation}
-#turn36.on{display:flex}#turn36 nav{position:absolute;top:max(18px,env(safe-area-inset-top));left:5%;right:5%;display:flex;justify-content:space-between}
-body:has(#entry99) #turn36.on{display:none}
-#turn36 button,.phone36{min-height:44px;border:1px solid #567455;border-radius:13px;background:#151f18;color:white;font:700 15px system-ui;padding:0 16px}
-#turn36 h2{font:700 clamp(24px,7vw,36px) Crest;margin:24px 0 8px}
-#turn36 p{font-size:14px;color:#b6c2ad;font-weight:500;max-width:80vw;margin:auto}
-#turn36 svg{animation:tilt36 2.6s ease-in-out infinite}
-@keyframes tilt36{0%,18%{transform:rotate(0)}55%,86%{transform:rotate(-90deg)}}
-@media(prefers-reduced-motion:reduce){#turn36 svg{animation:none}}
 body #screen.ui31 .phone36{position:absolute;top:3vh;left:3vw;min-height:36px;font:700 14px system-ui!important;z-index:3}
-</style><section id="turn36"><nav><button id="full36">⛶　Fullscreen</button><button id="exit36">Exit　×</button></nav><div><svg width="94" height="94" viewBox="0 0 94 94" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"><rect x="25" y="7" width="44" height="80" rx="9"/><path d="M41 78H53" stroke="#ffd16b"/></svg><h2>Rotate your phone</h2><p id="hint36">Play Infinite Havoc in landscape</p></div></section>`)
+</style>`)
+if(!$('turn36'))document.body.insertAdjacentHTML('beforeend',`<section id="turn36"><nav><button id="full36">⛶　Fullscreen</button><button id="exit36">Exit　×</button></nav><div><svg width="94" height="94" viewBox="0 0 94 94" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"><rect x="25" y="7" width="44" height="80" rx="9"/><path d="M41 78H53" stroke="#ffd16b"/></svg><h2>Rotate your phone</h2><p id="hint36">Play Infinite Havoc in landscape</p></div></section>`)
 let turned36=false
 function mobile36(){return phone36.matches||navigator.maxTouchPoints>0||innerWidth<=900}
 let ready97=!!fullscreen97(),switching97=false
