@@ -173,7 +173,7 @@ window.arena99=(()=>{
     setProgress(0,'Syncing profile…')
     try{await Promise.race([readProfile101(),new Promise(r=>setTimeout(r,4500))])}catch{}
    }
-   const resources=['Three.js','Models','Crew','Animations','Profile','Effects','Audio','World']
+   const resources=['Graphics','Models','Crew','Animations','Profile','Effects','Audio','World']
    let error=false,lastErr=''
    const bad=e=>{error=true;lastErr=e?.message||String(e||'boot')}
    window.addEventListener?.('error',bad)
