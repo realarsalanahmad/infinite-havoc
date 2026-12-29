@@ -1,0 +1,78 @@
+/* The same frame, lettering and bevels for profile, market and results */
+dialog.gate95,#screen.havoc95{
+ --light:#c0fff1;--glass:linear-gradient(150deg,#126468,#063844 48%,#062633);--edge:#68d1bd;
+ --rim:inset 0 2px 0 #ffffff46,inset 0 -4px 0 #03182868,0 5px 0 #021a27b0,0 12px 30px #00161a61;
+ color:#fff;font:700 clamp(11px,2.6vh,19px)/1.2 system-ui;text-shadow:0 2px #001d28;text-align:left;
+}
+dialog.gate95::backdrop,#screen.havoc95{background:radial-gradient(ellipse at 50% 35%,#003c4188,#011221ed);backdrop-filter:none}
+#screen.havoc95{display:grid;place-items:center;padding:0;overflow:auto;touch-action:pan-y}
+dialog.gate95,#screen.havoc95>section{border:2px solid var(--edge);border-radius:2.8vh;box-shadow:var(--rim);background:var(--glass);overflow:hidden;padding:0;box-sizing:border-box}
+.havoc95 :is(h1,h2,p,header,section,article,nav,aside,footer,form){margin:0;padding:0;box-sizing:border-box}
+.havoc95 :is(h1,h2){font:900 2.5em/1.07 Crest,Georgia,serif;letter-spacing:-.03em;color:#fff;text-shadow:0 .06em #0c5968,0 .105em #031f30}
+.havoc95 small{font:750 .79em/1.25 system-ui;letter-spacing:.04em;color:var(--light)}
+html body :is(dialog.gate95,#screen.havoc95) button{border:1.5px solid #8adaca;color:white;padding:.57em .95em;min-width:0;min-height:0;line-height:1.15;font:800 1em system-ui;display:inline-flex;align-items:center;justify-content:center;gap:.38em;border-radius:.78em;background:linear-gradient(#317d76,#115156);box-shadow:inset 0 2px #ffffff42,0 3px #00212a;text-shadow:0 1px 2px #002230;cursor:pointer;margin:0;white-space:normal;touch-action:manipulation}
+html body :is(dialog.gate95,#screen.havoc95) button:is(.hot,.cta95){background:linear-gradient(155deg,#fff 40%,#e5f7ff 41%,#a4d3ff);color:#0c345b;text-shadow:0 1px white;box-shadow:inset 0 -3px #8bb8df,0 3px #052439;border-color:white}
+html body :is(dialog.gate95,#screen.havoc95) button:active{transform:translateY(2px);filter:brightness(.9)}
+dialog.gate95{margin:auto;width:min(88vw,144vh,1030px);max-height:96dvh;overflow-y:auto;touch-action:pan-y}
+.gate95 form{display:grid;grid-template-columns:39% 61%}
+.gate95 .art95,.recap95 aside{display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at center,#2cb88c90,transparent 65%),repeating-conic-gradient(from 5deg,#19a8961a 0deg 12deg,transparent 12deg 24deg),linear-gradient(#065258,#032b36);border-right:1px solid #8effe753;gap:2vh;padding:2vh}
+.gate95 .brand95{width:94%;height:23vh;background:url(assets/havoc.webp) center/contain no-repeat}
+.havoc95 :is(.art95,aside) .face14.hero35{width:min(25vh,15vw)!important;height:min(25vh,15vw)!important;display:block;overflow:hidden;border:2px solid #dbfffc;border-radius:24%;background:linear-gradient(135deg,#095073,#1bd0b3);box-shadow:0 .35em #032333}
+.gate95 .art95 strong{font:900 1.4em Crest,serif}
+.gate95 section{display:flex;flex-direction:column;justify-content:center;padding:4.5vh 5.5vh;gap:1.5vh}
+.gate95 section>small,.recap95>div>small{color:#ffdc83;letter-spacing:.16em}
+.gate95 label{display:flex;align-items:center;gap:.5em;margin-top:.25em}
+.gate95 output{margin-left:auto;background:#002938;border:1px solid #74cfc5;border-radius:.5em;padding:.18em .7em;color:#afffe9}
+.gate95 #alias95{border:1px solid #6baea7;background:#042331;color:white;box-shadow:inset 0 3px 4px #01141f88;font:700 max(16px,1em) system-ui;border-radius:.7em;padding:.61em .83em;width:100%;box-sizing:border-box;user-select:text;touch-action:auto}
+.gate95 #alias95::placeholder{color:#87bdbc}
+.gate95 #age95{width:100%;height:5vh;min-height:22px;appearance:none;margin:0;background:transparent;touch-action:none;accent-color:#75f3c2;cursor:grab}
+#age95::-webkit-slider-runnable-track{height:.64em;border-radius:1em;background:linear-gradient(90deg,#4de5b1 var(--pct),#00222e var(--pct));border:1px solid #539f9c}
+#age95::-webkit-slider-thumb{appearance:none;width:1.8em;height:1.8em;border-radius:50%;border:2px solid white;background:radial-gradient(circle at 35% 20%,white,#aff8fa 34%,#32bad1);margin-top:-.68em;box-shadow:0 3px #012837}
+.gate95 p{font-size:.82em;line-height:1.35;color:#c3e7e3}
+.gate95 button.cta95{font-size:1.16em!important}
+#screen.havoc95 .store95{width:min(96vw,184vh,1450px);padding:2.7vh;display:flex;flex-direction:column;gap:1.7vh;max-height:96dvh}
+.store95 header,.store95 nav,.recap95 header,.recap95 footer,.recap95>div>section{display:flex;align-items:center;gap:1em}
+.store95 h2{font-size:2em}
+.store95 header div{margin-left:auto;display:flex;align-items:center;gap:.4em}
+.store95 header svg,.recap95 section svg{width:1.65em;height:1.65em}
+.store95 nav{gap:.6em;flex-wrap:wrap}
+.store95 nav button{padding:.32em .75em!important;font-size:.95em!important}
+.store95 nav svg{height:1.6em;width:1.6em}
+.store95 article{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4vh;padding:.45em .25em;overflow:auto;touch-action:pan-y}
+html body #screen.havoc95 .store95 article button{align-items:center;text-align:left;justify-content:flex-start;padding:.63em .52em;gap:.5em;background:linear-gradient(150deg,#247c7a,#0d404e);border-color:#68c7b6;touch-action:pan-y}
+html body #screen.havoc95 .store95 article button:disabled{opacity:.7;background:#072c37;cursor:default;border-color:#41707b;filter:none}
+.store95 article button>svg{flex:0 0 30%;width:30%;height:auto;max-height:12vh}
+.store95 article span{display:grid;gap:.29em}
+.store95 article small{font-weight:550;letter-spacing:0;color:#cff6ee;min-height:2.5em}
+.store95 article b{display:flex;align-items:center;gap:.33em;color:#f7fbfb}
+.store95 article button:disabled b{color:#ffb0a2}
+.store95 article b svg{width:1.27em;height:1.27em}
+.store95 footer{text-align:center;color:var(--light);font-size:.85em}
+#screen.havoc95 .recap95{width:min(92vw,154vh,1200px);display:grid;grid-template-columns:30% 70%}
+.recap95 aside strong{color:var(--light);max-width:95%;overflow-wrap:anywhere}
+.recap95 aside meter{width:78%;height:2em;accent-color:#63e9af}
+.recap95>div{padding:4vh;display:grid;gap:2.3vh}
+.recap95 h1{font-size:3.4em}
+.recap95 header{background:linear-gradient(90deg,#031f30,#124550);padding:.5em 1em;border-radius:.7em;justify-content:space-between}
+.recap95 header strong{font-size:1.8em;margin-left:.4em}
+.recap95 header b{color:#ffdf82}
+.recap95 article{display:grid;grid-template-columns:repeat(4,1fr);gap:.5em}
+.recap95 article div{display:grid;justify-items:center;background:#031f2e70;padding:.65em .12em;gap:.32em;border-radius:.7em;border:1px solid #82e9d34d}
+.recap95 article strong{font-size:1.36em}
+.recap95 article svg{width:2em;height:2em}
+.recap95 footer{gap:.6em}
+.recap95 footer .cta95{flex:1}
+html body #hud#hud #glacier51:not([hidden]){right:auto!important;bottom:auto!important;transform:none!important;pointer-events:none;background:linear-gradient(#13384be8,#031c2cf0);border:1px solid #8ddfff99;border-radius:12px;gap:3px;padding:1px 5px 1px 2px;font:800 clamp(9px,1.85vh,13px)/1 system-ui;box-shadow:0 2px #03132266}
+html body #hud #glacier51 svg{width:clamp(16px,3.7vh,22px);height:auto}
+html body #hud #glacier51[data-low=true]{color:#ffda87;border-color:#ffbb68}
+#screen #about92 .update95{background:linear-gradient(120deg,#126762,#07374a);padding:.85em;border-radius:1em;border:1px solid #8fe4cf;text-align:left}
+#screen #about92 .update95 h2{color:white;font-size:1.38em;margin:0 0 .25em}
+#screen #about92 .update95 b{color:#9ef2dc}
+@media(max-aspect-ratio:3/2){.store95 article{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-height:410px){.gate95 section{padding:3vh 5vh;gap:1.15vh}.gate95 h2{font-size:2em}.gate95 #alias95{padding:.38em .7em}.store95 article small{font-size:9px}.recap95>div{padding:3vh}}
+@media(orientation:portrait){dialog.gate95 form{grid-template-columns:100%}.gate95 .art95{flex-direction:row;padding:1vh}.gate95 .art95 strong{display:none}.gate95 .brand95{height:10vh;width:42%}.gate95 section{padding:5vw}}
+dialog.gate95[open]{display:block}
+#screen.havoc95 .recap95>div{min-width:0}
+#screen.havoc95 .store95 article button>svg{display:block;max-width:30%}
+#screen.havoc95 .store95 button span{min-width:0;overflow-wrap:anywhere}
+#screen.havoc95 .store95 nav button{touch-action:manipulation}

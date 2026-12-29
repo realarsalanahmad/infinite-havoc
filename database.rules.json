@@ -1,0 +1,50 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "scores": {
+      ".indexOn": [
+        "score"
+      ],
+      ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && query.orderByChild === 'score' && query.limitToLast === 50",
+      "$uid": {
+        ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && (auth.uid === $uid || root.child('friends').child(auth.uid).child($uid).exists())",
+        ".write": "auth != null && auth.uid === $uid && auth.token.firebase.sign_in_provider === 'google.com' && newData.exists()",
+        ".validate": "newData.hasChildren(['name','hero','score']) && (!data.exists() || newData.child('score').val() > data.child('score').val())",
+        "name": {
+          ".validate": "newData.isString() && root.child('profiles').child($uid).val() === newData.val()"
+        },
+        "score": {
+          ".validate": "newData.isNumber() && newData.val() > 0 && newData.val() <= 999999999 && newData.val() % 1 === 0"
+        },
+        "hero": {
+          ".validate": "newData.isNumber() && newData.val() % 1 === 0 && ((newData.val() >= 0 && newData.val() <= 3) || newData.val() === 5 || newData.val() === 14 || (newData.val() >= 16 && newData.val() <= 20) || (newData.val() >= 22 && newData.val() <= 25))"
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    },
+    "handles": {
+      "$key": {
+        ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com'",
+        ".write": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && !data.exists() && newData.val() === auth.uid && newData.parent().parent().child('profiles').child(auth.uid).val().toLowerCase() === $key"
+      }
+    },
+    "profiles": {
+      "$uid": {
+        ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com'",
+        ".write": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.uid === $uid && !data.exists() && newData.isString() && newData.val().matches(/^[a-zA-Z0-9_]{3,16}$/) && newData.parent().parent().child('handles').child(newData.val().toLowerCase()).val() === auth.uid"
+      }
+    },
+    "friends": {
+      "$uid": {
+        ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.uid === $uid",
+        ".validate": "newData.hasChildren()",
+        "$other": {
+          ".write": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.uid === $uid && $uid !== $other && (!newData.exists() || (newData.isString() && root.child('profiles').child($other).val() === newData.val()))"
+        }
+      }
+    }
+  }
+}

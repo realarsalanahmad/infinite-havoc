@@ -1,0 +1,16 @@
+# Generated standalone local build (Vercel serves public/)
+Infinite-Havoc.html
+
+# Local test logs & screenshots
+reports/
+
+# OS / Editor / Tooling
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.vercel/
+__pycache__/
+*.pyc
+node_modules/
+.env*
